@@ -1,4 +1,4 @@
-<h1>Hi there, I'm <a href="https://hemakalyan.vercel.app/">Hema Kalyan</a>👋</h1>
+<h1>Hi there, I'm <a href="https://hemakalyan.dev/">Hema Kalyan</a>👋</h1>
 
 I'm an Artificial Intelligence and Machine Learning professional with 3+ years of hands-on experience in innovating and deploying AI models.  Driven by a deep passion for AI, I actively research open-source and industry-leading libraries and tools, build end-to-end projects across diverse use cases and domains, while concurrently working on <b>ZoomRx</b> as a <b>Product Associate</b>
 
@@ -48,7 +48,7 @@ I love discussing about tech, finance, or anything that can uplift communities. 
 
 
 <!-- Readme Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KalyanM45&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KalyanM45&theme=react-dark&area=true&hide_border=true" width="100%"/>
 
 <!-- Profile Visitors Count -->
 <p align="center"><img src="https://komarev.com/ghpvc/?username=KalyanM45&label=Profile%20views&color=0e75b6&style=flat" alt="kalyanmurapaka45" /></p>
